@@ -52,6 +52,18 @@
       "created_at": "2026-12-08T13:43:18.902Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "d53b106f-20a1-437d-afae-cbc3422c2fe3",
+      "role": "user",
+      "content": "tienes ya acceso a mi git hub?",
+      "status": "pending",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-08T13:45:34.498Z",
+      "sender": "ios",
+      "is_cancelled": false
     }
   ]
 }
